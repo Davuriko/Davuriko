@@ -24,7 +24,7 @@ Passionate about software development, AI workflows, and turning ideas into work
   <a href="https://github.com/Davuriko">
     <img src="https://img.shields.io/badge/GitHub-Davuriko-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://davuriko.github.io/portofolio/">
+  <a href="https://portofolio-daffa-abdur-rasyid.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Live%20Site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
