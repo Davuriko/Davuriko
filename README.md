@@ -13,4 +13,4 @@ Passionate about software development, AI workflows, and turning ideas into work
 
 ### 📫 Connect With Me
 - **GitHub:** [github.com/Davuriko](https://github.com/Davuriko)
-- **LinkedIn / Portfolio:** *(tambahkan link-mu di sini jika sudah siap)*
+- **LinkedIn / Portfolio:** [Portofolio](https://davuriko.github.io/portofolio/)
